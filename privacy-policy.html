@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Bulk Images Downloader</title>
+  <meta
+    name="description"
+    content="Privacy Policy for the Bulk Images Downloader browser extension for Chrome, Microsoft Edge, and Firefox."
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./privacy-policy.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" width="18" height="18">
+            <rect x="3" y="3" width="13" height="13" rx="3.5" stroke="currentColor" stroke-width="2.1" />
+            <path d="M9 21H17.5C19.433 21 21 19.433 21 17.5V9" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" />
+            <circle cx="9.5" cy="9.5" r="2" fill="currentColor" />
+          </svg>
+        </span>
+        <div>
+          <div class="brand-title">Bulk Images Downloader</div>
+          <div class="brand-sub">Legal &amp; Store Documentation</div>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Legal navigation">
+        <a class="nav-link active" href="./privacy-policy.html">Privacy Policy</a>
+        <a class="nav-link" href="./terms-and-conditions.html">Terms &amp; Conditions</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="hero-card">
+      <div class="badge"><span class="dot-green"></span><span>100% LOCAL PROCESSING · ZERO TRACKING</span></div>
+      <h1>Privacy Policy</h1>
+      <p class="lead">
+        Bulk Images Downloader is built with a strict privacy-first architecture. All image extraction, SVG sanitization, WebP-to-PNG/JPG conversion, and ZIP bundling happen locally inside your browser—never on external servers.
+      </p>
+      <div class="meta-row">
+        <span><strong>Effective Date:</strong> December 9, 2026</span>
+        <span><strong>Extension:</strong> Bulk Images Downloader (Chrome, Edge &amp; Firefox)</span>
+        <span><strong>Data Collected:</strong> None</span>
+      </div>
+    </div>
+
+    <article class="doc-card">
+      <section>
+        <h2>1. Summary of Our Privacy Practices</h2>
+        <div class="callout">
+          <strong>Zero Personal Data Collection:</strong> We do not collect, transmit, store remotely, sell, rent, or share your browsing history, downloaded files, inspected URLs, personal identity, or analytics metrics. No user account or external telemetry is required or included.
+        </div>
+      </section>
+
+      <section>
+        <h2>2. Data Processed Locally on Your Device</h2>
+        <p>When you actively open or use Bulk Images Downloader, the extension processes the following data strictly on your device in memory or local browser storage:</p>
+        <ul>
+          <li>
+            <strong>Webpage Media Metadata (<code>storage.session</code>):</strong> Image, SVG, and CSS background URLs, dimensions, and filenames discovered on tabs you visit are held temporarily in session memory/storage while your browser session is open so switching between the popup and Side Panel is instantaneous. Cached tab data is automatically evicted on navigation, tab closure, or browser restart.
+          </li>
+          <li>
+            <strong>Preferences (<code>storage.local</code>):</strong> Your chosen UI theme (Dark or Light), download subfolder template, default image conversion format (Original, PNG, JPG), and concurrency limit (1–8) are saved locally via browser storage.
+          </li>
+          <li>
+            <strong>Bounded Download Queue History (<code>storage.local</code>):</strong> Recent download task metadata (filename, byte progress, status) is stored locally and automatically pruned to keep at most the latest 25 completed/finished entries and cleared after 24 hours. Large inline SVG URIs are compacted once downloads complete.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. Browser Permissions &amp; Why Each Is Used</h2>
+        <p>Every requested permission maps directly to a core feature of the extension:</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Permission</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>activeTab</code> &amp; <code>tabs</code></td>
+              <td>Identifies the active tab URL/domain to organize subfolders and display media belonging only to the page you are viewing.</td>
+            </tr>
+            <tr>
+              <td><code>scripting</code></td>
+              <td>Injects and runs the DOM media scanner on the active webpage when you scan a tab.</td>
+            </tr>
+            <tr>
+              <td><code>downloads</code></td>
+              <td>Saves selected images, SVGs, converted PNG/JPG files, and ZIP archives directly to your browser's Downloads directory and tracks transfer progress/speed.</td>
+            </tr>
+            <tr>
+              <td><code>storage</code></td>
+              <td>Persists local preferences, bounded queue history, and temporary tab session snapshots on your device.</td>
+            </tr>
+            <tr>
+              <td><code>contextMenus</code></td>
+              <td>Adds right-click shortcuts to save an image or open the dockable Side Panel.</td>
+            </tr>
+            <tr>
+              <td><code>sidePanel</code> / Sidebar</td>
+              <td>Displays the extension in a dockable browser Side Panel so pasting URLs into the Links inspector never closes the window.</td>
+            </tr>
+            <tr>
+              <td><code>offscreen</code></td>
+              <td>Creates a temporary local document inside Chromium to bundle selected files into ZIP archives and render canvas PNG/JPG conversions without uploading anything online.</td>
+            </tr>
+            <tr>
+              <td><code>&lt;all_urls&gt;</code></td>
+              <td>Allows scanning embedded media, resolving page links you paste in the Links tab, and fetching full-resolution cross-origin assets on websites you choose to inspect.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>4. Network Connections &amp; Third-Party Websites</h2>
+        <p>
+          Bulk Images Downloader never sends your data to developer-owned servers, analytics endpoints, or third-party tracking SDKs.
+        </p>
+        <p>
+          Network requests occur only when you instruct the extension to inspect a pasted URL in the <strong>Links</strong> tab, check full-resolution image availability, convert an asset, or download files/ZIP bundles. Those HTTP/HTTPS requests go directly from your browser to the origin websites and CDNs hosting the media. Those external sites are governed by their own privacy policies and terms of service.
+        </p>
+      </section>
+
+      <section>
+        <h2>5. Security Protections</h2>
+        <ul>
+          <li><strong>Local Network &amp; SSRF Protection:</strong> Blocks dangerous URL schemes (<code>file://</code>, <code>javascript:</code>) and prevents public links pasted into the Link Inspector from redirecting to private/local IP ranges or cloud metadata endpoints (such as <code>169.254.169.254</code>).</li>
+          <li><strong>SVG XSS Sanitization:</strong> Strips executable <code>&lt;script&gt;</code> tags, <code>&lt;foreignObject&gt;</code> elements, inline event handlers, and <code>javascript:</code> URIs from extracted SVGs before preview, clipboard copy, or export.</li>
+          <li><strong>No Remote Code Execution:</strong> All JavaScript runs strictly from the verified local extension package.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>6. Advertising &amp; Monetization Disclosure</h2>
+        <p>
+          Currently, all promotional or sponsored ad slots inside the extension UI are disabled, and no third-party advertising SDKs are loaded. If an optional privacy-first sponsorship unit is enabled in a future release, this Privacy Policy will be updated prior to release and users will continue to have zero tracking of personal browsing history.
+        </p>
+      </section>
+
+      <section>
+        <h2>7. Data Retention &amp; Your Choices</h2>
+        <ul>
+          <li>You can clear finished download history at any time using the <strong>Clear done</strong> button inside the Downloads drawer.</li>
+          <li>You can remove individual or all locally stored data by resetting extension settings or uninstalling Bulk Images Downloader from your browser.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>8. Chrome Web Store Limited Use &amp; Regulatory Compliance</h2>
+        <p>
+          Because Bulk Images Downloader collects no personal or user data and performs all processing strictly on-device, we comply with the Chrome Web Store User Data Policy (including Limited Use requirements), Microsoft Edge Add-ons Developer Policies, Mozilla Add-on Policies, GDPR, and CCPA. We do not sell user data or use it for creditworthiness, personalized advertising, or profiling.
+        </p>
+      </section>
+
+      <section>
+        <h2>9. Children's Privacy</h2>
+        <p>
+          This extension is a general productivity tool and does not knowingly collect personal information from anyone, including children under the age of 13.
+        </p>
+      </section>
+
+      <section>
+        <h2>10. Changes to This Policy &amp; Contact</h2>
+        <p>
+          If our privacy practices change in a future update, we will revise the Effective Date at the top of this page before releasing the update.
+        </p>
+        <p>
+          For privacy questions or support inquiries before or after store publication, contact us at:
+          <strong>support@bulkimagedownloader.app</strong>.
+        </p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <span>&copy; 2026 Bulk Images Downloader. All rights reserved.</span>
+    <span><a href="./terms-and-conditions.html">Read Terms &amp; Conditions</a></span>
+  </footer>
+</body>
+</html>
